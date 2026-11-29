@@ -1,0 +1,19 @@
+{
+  "id": "soonkiji/ntl-qwen-lora-infer",
+  "title": "Name That LLM Qwen LoRA infer",
+  "code_file": "main.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [
+    "soonkiji/ntl-qwen25-3b-hf",
+    "soonkiji/ntl-qwen-lora-adapters"
+  ],
+  "competition_sources": [
+    "name-that-llm"
+  ],
+  "kernel_sources": []
+}

@@ -1,0 +1,22 @@
+{
+ "source": "kaggle_deberta/v9dev_run/oof_*_v8.npz (12 members)",
+ "weights_from": "kaggle_deberta/v9dev_run/summary_v8.json \u2014 version 4, public LB 0.455",
+ "members": {
+  "style": 0.06984949183896005,
+  "styletr": 0.07683444102285607,
+  "surr": 0.08451788512514163,
+  "ent": 0.0,
+  "pointwise": 0.0,
+  "softL": 0.0,
+  "softL12": 0.0,
+  "softB": 0.3287546184641228,
+  "hedge": 0.10101010101010101,
+  "softL_C003": 0.3390334625388184,
+  "mlp": 0.0,
+  "hier": 0.0
+ },
+ "cv_balanced_accuracy": 0.5964,
+ "rows": 2699,
+ "class_order": "sorted(train.model.unique())",
+ "note": "members blended in log space with the v4 weights, then softmax -> probabilities; folds seed 0 with appearance-order prompt groups (same folds train_dgx.py defaults to)"
+}

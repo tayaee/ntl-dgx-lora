@@ -1,0 +1,11 @@
+{
+  "folds": "all",
+  "batch_size": 8,
+  "max_len": 512,
+  "dtype": "fp16",
+  "use_calib": 1,
+  "save_fold_probs": 1,
+  "blend_with": null,
+  "blend_weight": 0.5,
+  "blend_space": "log"
+}
